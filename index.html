@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <!-- Connecting CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">MyPortfolio</a>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <p class="small-heading">WELCOME TO MY PORTFOLIO</p>
+                <h1>Hi, I'm <span>JANHVI VERMA </span></h1>
+                <h2>
+
+I am a B.Tech student with a strong interest in technology, programming, and web development. I enjoy exploring new technologies, learning programming languages, and creating interactive websites.
+
+I believe in continuous learning and improving my skills through practical projects.<h2>
+                <p>
+                    I enjoy learning new technologies and creating
+                    simple and useful websites.
+                </p>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+
+            <div class="profile">
+                <img src="./images/profile.jpg" alt="My Profile Photo" >
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-intro">
+                I am a motivated and enthusiastic B.Tech student who is passionate about learning new technologies and developing technical skills.
+
+I have knowledge of HTML, CSS, JavaScript, and Java. I enjoy solving problems, working on practical assignments, and exploring creative ideas.
+
+My goal is to become a skilled software developer and contribute to meaningful projects. I am always ready to learn, improve, and take on new challenges.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section" id="education">
+            <h2 class="section-title">Qualification Details</Details></h2>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Bachelor of Technology</h3
+                        >
+                        <h4>2nd year</h4>
+                    <p>Branch- CSE(AI/ML)</p>
+                    <p>SHRI RAMSWAROOP MEMORIAL UNIVERSITY</p>
+                    </div>
+
+                <div class="card">
+                    <h3>Class 12th</h3>
+                    <p>H.R.A. Montessori inter college</p>
+                    <p>2025</p>
+                </div>
+
+                <div class="card">
+                    <h3>Class 10th</h3>
+                    <p>H.R.A. Montessori inter college</p>
+                    <p>2023</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section" id="skills">
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill">
+                    <p>HTML - 75%</p>
+                    <div class="skill-track">
+                        <div class="skill-fill html"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <p>CSS - 70%</p>
+                    <div class="skill-track">
+                        <div class="skill-fill css"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <p>JavaScript - 60%</p>
+                    <div class="skill-track">
+                        <div class="skill-fill javascript"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <p>Java - 70%</p>
+                    <div class="skill-track">
+                        <div class="skill-fill java"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section" id="projects">
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Portfolio Website</h3>
+                    <p>A personal website made using HTML, CSS and JavaScript.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Student Registration Form</h3>
+                    <p>A simple registration form made using HTML and CSS.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <h2 class="section-title">Contact Me</h2>
+
+            <p class="section-intro">
+                You can contact me using the form below.
+            </p>
+
+            <form class="contact-form" id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <input type="email" id="email" placeholder="Your Email" required>
+
+                <textarea id="message" rows="5"
+                    placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn">Submit</button>
+            </form>
+
+            <p class="github-link">
+                GitHub:
+                <a href="https://github.com/" target="_blank">
+                    Add Your GitHub Profile
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Your Name. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Connecting JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
